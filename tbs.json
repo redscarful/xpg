@@ -154,17 +154,14 @@
       "filterable" : 1,
       "ext" : ""
     },
-            
-    {
-      "key" : "csp_Gz360",
-      "name" : "瓜子┃App",
-      "type" : 3,
-      "jar" : "https://raw.giteeusercontent.com/zhang-dongmin/xpg/raw/master/mi2608081.jar",
-      "searchable" : 1,
-      "quickSearch" : 0,
-      "api" : "csp_Gz360"
-    },
-         
+  {
+  "key": "瓜子",
+  "name": "瓜子┃APP",
+  "type": 3,
+  "jar": "./guazi.jar",
+  "api": "csp_Gz360",
+  "ext": ""
+},   
     {
       "key" : "csp_XY",
       "name" : "星芽┃短剧",
