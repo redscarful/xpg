@@ -148,6 +148,33 @@
       "api": "csp_AppRJ",
       "ext": "http://v.rbotv.cn"
     },
+              {
+  "key": "kan",
+  "name": "看客┃App",
+  "type": 3,
+  "playerType": 1,
+  "jar": "./kanke.jar",
+  "api": "csp_Kanke",
+  "ext": ""
+},
+              {
+  "key": "4k",
+  "name": "4k影院┃App",
+  "type": 3,
+  "playerType": 1,
+  "jar": "./sikyy.jar",
+  "api": "csp_Sikyy",
+  "ext": ""
+},
+{
+  "key": "vipyy",
+  "name": "VIP影院┃App",
+  "type": 3,
+  "playerType": 1,
+  "jar": "./vipyy.jar",
+  "api": "csp_Vipyy",
+  "ext": ""
+},
 
         {
       "key": "干饭",
