@@ -149,6 +149,15 @@
       "ext": "http://v.rbotv.cn"
     },
               {
+  "key": "kua",
+  "name": "夸看┃App",
+  "type": 3,
+  "playerType": 1,
+  "jar": "./kuakan.jar",
+  "api": "csp_Kuakan",
+  "ext": ""
+},
+              {
   "key": "kan",
   "name": "看客┃App",
   "type": 3,
