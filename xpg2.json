@@ -184,6 +184,15 @@
   "api": "csp_Vipyy",
   "ext": ""
 },
+              {
+  "key": "wanjia",
+  "name": "万家┃App",
+  "type": 3,
+  "playerType": 1,
+  "jar": "./wanjia.jar",
+  "api": "csp_WanJia",
+  "ext": ""
+},
 
         {
       "key": "干饭",
