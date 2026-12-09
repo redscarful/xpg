@@ -175,15 +175,6 @@
   "api": "csp_Sikyy",
   "ext": ""
 },
-{
-  "key": "vipyy",
-  "name": "VIP影院┃App",
-  "type": 3,
-  "playerType": 1,
-  "jar": "./vipyy.jar",
-  "api": "csp_Vipyy",
-  "ext": ""
-},
               {
   "key": "wanjia",
   "name": "万家┃App",
