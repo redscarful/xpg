@@ -1,7 +1,7 @@
 {
 "spider": "./2.png;md5;6a396033ae45efee57ba789f91d7123e",
 "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-"marquee": "MjAyNi8xMi8wOee6v+i3r+W3suabtOaWsO+8jOaWsOWKoOWFpeeci+WuouOAgeS4h+WutuOAgeWkuOeci+OAgTRL5b2x6Zmi44CBdmlw5b2x6Zmi57q/6Lev5a6M576O6Kej5p6Q77yM5peg6ZyA5ouF5b+D6LeR6YeP77yM5pu05aSa5aW955So6L2v5Lu25bC95Zyo5bCP6I2J5Y+j5LukQ0NDQyAxMUFB",   
+"marquee": "MjAyNi8xMi8xMOe6v+i3r+W3suabtOaWsO+8jOabtOWkmuWlveeUqOi9r+S7tuWwveWcqOWwj+iNieWPo+S7pENDQ0MgMTFBQQ==",   
 "lives": [
           {
       "name":"机缘宝盒",
@@ -352,6 +352,23 @@
   "api": "csp_DuanJuAiQiMiao",
   "ext": ""
 },
+              {
+  "key": "duanju2",
+  "name": "盒马┃短剧",
+  "type": 3,
+  "jar": "./duanju2.jar",
+  "api": "csp_HemaAmns",
+  "ext": ""
+},
+{
+  "key": "duanju3",
+  "name": "围观┃短剧",
+  "type": 3,
+  "jar": "./duanju2.jar",
+  "api": "csp_WgdjAmns",
+  "ext": ""
+},
+              
               {
       "key": "Live",
       "name": "斗鱼虎牙┃直播",
