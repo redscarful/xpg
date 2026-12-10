@@ -232,14 +232,13 @@
       "ext": "https://shdy5.us"
     },
 
-              {
-      "key": "csp_Dm84",
-      "name": "动漫┃巴士",
-      "type": 3,
-      "playerType": "2",
-      "api": "csp_Dm84",
-      "ext": "https://dm84.net"
-    },
+ {
+  "key": "dm84",
+  "name": "动漫巴士",
+  "type": 3,
+  "api": "csp_Dm84",
+  "jar": "./Dm84.jar"
+},
               {
       "key": "酷狗",
       "name": "酷狗┃音乐",
