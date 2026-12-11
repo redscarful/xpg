@@ -159,6 +159,14 @@
   "api": "csp_Kanke",
   "ext": ""
 },
+              {
+  "key": "ppg",
+  "name": "皮皮狗┃App",
+  "type": 3,
+  "jar": "./pipigou.jar",
+  "api": "csp_Pipigou",
+  "ext": ""
+},
            
 
         {
@@ -177,13 +185,6 @@
         "version": "1.0.0.3",
         "decrypt": "0"
       }
-    },
-              {
-      "key": "光盘",
-      "name": "光盘┃APP",
-      "type": 3,
-      "api": "csp_AppQi",
-      "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK"
     },
               {
       "key": "行动",
