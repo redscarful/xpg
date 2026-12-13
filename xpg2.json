@@ -377,6 +377,19 @@
   "api": "csp_WgdjAmns",
   "ext": ""
 },
+
+{
+  "key": "dou",
+  "name": "斗球┃赛事",
+  "type": 3,
+  "jar": "./kanqiu.jar",
+  "api": "csp_Suji",
+  "ext": "",
+  "style": {
+                "type": "rect",
+                "ratio": 1.597
+            }
+},
               
               {
       "key": "Live",
