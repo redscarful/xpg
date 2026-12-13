@@ -148,6 +148,14 @@
       "api": "csp_AppRJ",
       "ext": "http://v.rbotv.cn"
     },
+              {
+  "key": "t9",
+  "name": "T9影院┃App",
+  "type": 3,
+  "jar": "./t9.jar",
+  "api": "csp_T9",
+  "ext": ""
+},
 
               {
   "key": "kan",
