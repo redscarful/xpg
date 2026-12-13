@@ -305,7 +305,7 @@
             "name": "New6v┃App",
             "type": 3,
             "api": "csp_New6v",
-            "jar": "https://raw.giteeusercontent.com/zhang-dongmin/xpg/raw/master/spider.jar",
+            "jar": "http://38.76.193.127/cj_proxy.php?url=https://raw.giteeusercontent.com/zhang-dongmin/xpg/raw/master/spider.jar",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1
@@ -316,7 +316,7 @@
       "key": "量子资源",
       "name": "量子┃App",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
+      "api": "http://38.76.193.127/cj_proxy.php?url=https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "categories": 
