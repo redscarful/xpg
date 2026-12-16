@@ -168,15 +168,7 @@
   "api": "csp_Kanke",
   "ext": ""
 },
-              {
-  "key": "ppg",
-  "name": "皮皮狗┃App",
-  "type": 3,
-  "jar": "./pipigou.jar",
-  "playerType":1,
-  "api": "csp_Pipigou",
-  "ext": ""
-},
+
            
 
         {
