@@ -152,7 +152,7 @@
   "key": "t9",
   "name": "T9影院┃App",
   "type": 3,
-  "playerType":0,
+  "playerType":1,
   "jar": "./t9.jar",
   "api": "csp_T9",
   "ext": ""
