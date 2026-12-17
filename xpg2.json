@@ -149,6 +149,14 @@
       "ext": "http://v.rbotv.cn"
     },
               {
+            "key":"瓜子",
+            "name":"瓜子┃App", 
+            "api":"csp_Gz360", 
+            "type": 3, 
+            "playerType":1,
+            "jar":"./csp_Gz360.jar"
+        },
+              {
   "key": "t9",
   "name": "T9影院┃App",
   "type": 3,
