@@ -165,15 +165,6 @@
   "api": "csp_T9",
   "ext": ""
 },
-                      {
-  "key": "yemao",
-  "name": "夜猫┃App",
-  "type": 3,
-  "jar": "./yemao.jar",
-  "playerType":1,
-  "api": "csp_Yemao",
-  "ext": ""
-},
 
               {
   "key": "kan",
